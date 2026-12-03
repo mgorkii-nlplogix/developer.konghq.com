@@ -1,7 +1,6 @@
-This tutorial requires access to SaladCloud AI Gateway and a SaladCloud API key.
+This tutorial requires a SaladCloud organization with a positive credit balance and an organization-specific AI Gateway API key.
 
-1. [Request access to SaladCloud AI Gateway](https://salad.com/ai-gateway).
-1. Retrieve your API key from the [SaladCloud Portal](https://portal.salad.com/).
+1. Follow the [self-service setup guide](https://docs.salad.com/ai-gateway/tutorials/getting-started) to fund your organization and create an AI Gateway API key.
 1. Create a decK variable with the API key:
 
    ```sh
